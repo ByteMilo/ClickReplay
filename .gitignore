@@ -1,0 +1,17 @@
+# Generated build outputs
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+/runtimeconfig.json
+
+# Local development environment
+/.venv/
+/.env
+/.env.*
+
+# Private recordings and settings
+/user_data/
+
+# Local logs
+*.log
